@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "fe3697cb8b9afbbd21d245791b099fa6e3b86cb78dec03794e6ae7a71f8fbd76",
-      "source": {
-        "revision": "775740a2026d4daa73a3bd7e236dcb67343919ff",
-        "path": "README.md",
-        "sha256": "58b74d9ece53d87d299ae97f38ae727baae0998b23727a62feac3760d2ffb2ea",
-        "authors": [
-          "Kyle Celano",
-          "Nicholas Sieger",
-          "Sam Spiro"
-        ],
-        "locator": "arXiv:2309.07240v2, Section 6, Conjecture 6.4, p. 34. Definitions on pp. 2, 4 and 7.",
-        "prior_credit": "Celano, Sieger and Spiro prove the lower bound in Proposition 1.8 and the exact tournament case in Theorem 1.9."
-      },
       "reading": {
         "en": {
           "statement": "Let $D$ be any orientation of a finite complete multipartite graph, and let $r$ be the number of parts of odd size. Show that\n$$\n\\operatorname{mult}(A_D(t),-1)=\\left\\lfloor\\frac{r}{2}\\right\\rfloor.\n$$",
@@ -37,7 +23,45 @@
           "title": "完全多部图取向的欧拉多项式在负一处的根重数",
           "value": "该猜想用各部大小的奇偶性刻画负一处的精确重数，适用于完全多部图的所有取向。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "零顶点时满射迫使部数为零，空排列贡献 1，等式两边均为零。单部无弧，A_D=n!。r=0 或 r=1 时目标断言 A_D(−1) 非零。两单点部的单弧取向给出 A_D=1+t。",
+        "correspondence": {
+          "conclusion": "筛选大小为奇数的部得到 r。oddParts / 2 是自然数除法，给出下取整。Polynomial.rootMultiplicity 计算整数多项式在 −1 处的精确根重数。",
+          "correspondence": "有限顶点集经双射重标为 Fin n，非空分部对应满射到 Fin m 的纤维。标签加一给出保序换号，保持每条弧的下降判断。README、实际提交和同版登记的对应英文段落逐字一致。中文冻结稿与提交逐字一致。两种语言的公式相同，下降句内的公式顺序随语序调整。",
+          "definitions": "第 2 页第 1 节规定有限顶点、无自环及无同向重弧，定义双射标号及严格下降弧，式 (1) 对全部标号求和。第 4 页定义完全多部图，第 7 页第 2.1 节规定有限简单图及其取向。第 5 页第 1.1.3 节引入根重数。",
+          "hypotheses": "满射的纤维是非空的部。弧的邻接等价式规定异部有边、同部无边，反向互斥规定每条边恰有一个方向。有序顶点对的有限集合排除同向重弧。",
+          "reviewer": "site-review-coIp8706pBCL2KhsU17NsQF0Q_uV5BXfIPNCWEUTU-4",
+          "scope": "目标覆盖任意有限规模、任意非空分部和任意取向。open-question 对应原文猜想身份，第 6 页的辅助引文记录下界及锦标赛特例的成果归属，DOI 引文记录期刊出版信息。本次核对冻结题面、来源和闭合命题的静态对应。",
+          "source_statement": "Kyle Celano、Nicholas Sieger 和 Sam Spiro 在 Eulerian Polynomials for Digraphs，arXiv:2309.07240v2（2023-09-18），第 6 节第 34 页猜想 6.4 断言，有 r 个奇数大小部的完全多部图的任意取向，其欧拉多项式在 −1 处的根重数等于 ⌊r/2⌋。PDF 的字形位置确认 r 在分数线上方，2 在下方。 https://arxiv.org/pdf/2309.07240v2#page=34"
+        },
+        "dependencies": "冻结文件导入 Mathlib.Algebra.Polynomial.Roots 与 Mathlib.Data.Fintype.Perm。辅助定义使用局部 Classical 和 BigOperators。wishpool_target_prop 在一个 Prop 中绑定全部变量。",
+        "domains": "顶点数、部数和奇部数为自然数。顶点及部索引取自 Fin n 和 Fin m，弧是有限有序对集合，标号是 Fin n 的自等价，多项式系数为整数。",
+        "evidence": {
+          "audit_sha256": "9397fb0d7ef56109b9fbdd97a1b8fd780e7d0f8403f0bba3bc8629898d1cdc7b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e38fa2399084f47a5e10c0a23581cd150b32eeba28ce77f5cb7b843f337153a1"
+        },
+        "nonvacuity": "将任一分部的异部边由较小顶点指向较大顶点，即给出满足前提的一种取向。任一可行弧集都得到 A_D(1)=n!>0，使重数应用于非零多项式。",
+        "preparer": "site-publication-775740a2026d4daa73a3bd7e236dcb67343919ff",
+        "reviewer": "site-review-coIp8706pBCL2KhsU17NsQF0Q_uV5BXfIPNCWEUTU-4",
+        "source_sha256": "58b74d9ece53d87d299ae97f38ae727baae0998b23727a62feac3760d2ffb2ea",
+        "target_digest": "fe3697cb8b9afbbd21d245791b099fa6e3b86cb78dec03794e6ae7a71f8fbd76"
+      },
+      "source": {
+        "authors": [
+          "Kyle Celano",
+          "Nicholas Sieger",
+          "Sam Spiro"
+        ],
+        "locator": "arXiv:2309.07240v2, Section 6, Conjecture 6.4, p. 34. Definitions on pp. 2, 4 and 7.",
+        "path": "README.md",
+        "prior_credit": "Celano, Sieger and Spiro prove the lower bound in Proposition 1.8 and the exact tournament case in Theorem 1.9.",
+        "revision": "775740a2026d4daa73a3bd7e236dcb67343919ff",
+        "sha256": "58b74d9ece53d87d299ae97f38ae727baae0998b23727a62feac3760d2ffb2ea"
+      },
+      "state": "ready",
+      "target_digest": "fe3697cb8b9afbbd21d245791b099fa6e3b86cb78dec03794e6ae7a71f8fbd76"
     }
   }
 }
