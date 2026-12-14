@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-104331-F4DB-CompleteMultipartiteEulerianRootMultiplicity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fe3697cb8b9afbbd21d245791b099fa6e3b86cb78dec03794e6ae7a71f8fbd76",
+      "source": {
+        "revision": "775740a2026d4daa73a3bd7e236dcb67343919ff",
+        "path": "README.md",
+        "sha256": "58b74d9ece53d87d299ae97f38ae727baae0998b23727a62feac3760d2ffb2ea",
+        "authors": [
+          "Kyle Celano",
+          "Nicholas Sieger",
+          "Sam Spiro"
+        ],
+        "locator": "arXiv:2309.07240v2, Section 6, Conjecture 6.4, p. 34. Definitions on pp. 2, 4 and 7.",
+        "prior_credit": "Celano, Sieger and Spiro prove the lower bound in Proposition 1.8 and the exact tournament case in Theorem 1.9."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $D$ be any orientation of a finite complete multipartite graph, and let $r$ be the number of parts of odd size. Show that\n$$\n\\operatorname{mult}(A_D(t),-1)=\\left\\lfloor\\frac{r}{2}\\right\\rfloor.\n$$",
+          "title": "Multiplicity of minus one for Eulerian polynomials of oriented complete multipartite graphs",
+          "value": "The conjecture gives the exact multiplicity at minus one from the part sizes, uniformly over all orientations."
+        },
+        "zh": {
+          "statement": "设 $D$ 是任意有限完全多部图的一种取向，$r$ 是顶点数为奇数的部的个数。证明\n$$\n\\operatorname{mult}(A_D(t),-1)=\\left\\lfloor\\frac{r}{2}\\right\\rfloor.\n$$",
+          "title": "完全多部图取向的欧拉多项式在负一处的根重数",
+          "value": "该猜想用各部大小的奇偶性刻画负一处的精确重数，适用于完全多部图的所有取向。"
+        }
+      }
+    }
+  }
 }
